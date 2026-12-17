@@ -1,0 +1,19 @@
+Criterion,Score,N,rho,lo,hi,Expected_for_distress
+Stress symptoms,Distress,314,0.523,0.434,0.611,positive
+Stress symptoms,Control,314,0.142,0.041,0.252,positive
+Stress symptoms,Total,314,0.488,0.391,0.572,positive
+Physical exhaustion,Distress,264,0.353,0.252,0.459,positive
+Physical exhaustion,Control,264,-0.017,-0.136,0.119,positive
+Physical exhaustion,Total,264,0.271,0.167,0.387,positive
+Sleep quality,Distress,264,-0.174,-0.29,-0.04,negative
+Sleep quality,Control,264,0.059,-0.056,0.185,negative
+Sleep quality,Total,264,-0.129,-0.254,-0.003,negative
+Mental wellbeing,Distress,264,-0.328,-0.444,-0.198,negative
+Mental wellbeing,Control,264,-0.193,-0.319,-0.067,negative
+Mental wellbeing,Total,264,-0.376,-0.477,-0.253,negative
+Quality-of-life satisfaction,Distress,264,-0.215,-0.342,-0.088,negative
+Quality-of-life satisfaction,Control,264,-0.111,-0.236,0.01,negative
+Quality-of-life satisfaction,Total,264,-0.249,-0.37,-0.13,negative
+Social support,Distress,264,-0.113,-0.233,-0.003,negative
+Social support,Control,264,-0.099,-0.223,0.025,negative
+Social support,Total,264,-0.131,-0.25,-0.001,negative

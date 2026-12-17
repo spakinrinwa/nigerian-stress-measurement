@@ -1,0 +1,11 @@
+Scale,Coefficient,estimate,lo,hi
+Distress,alpha,0.737,0.676,0.783
+Distress,ordinal alpha,0.771,0.714,0.814
+Distress,ordinal omega,0.774,0.719,0.817
+Control,alpha,0.639,0.557,0.706
+Control,ordinal alpha,0.683,0.602,0.749
+Control,ordinal omega,0.69,0.616,0.753
+Total,alpha,0.632,0.562,0.697
+Total,ordinal alpha,0.661,0.591,0.724
+Total,ordinal omega,0.611,0.434,0.717
+Total,"ordinal omega, two-factor",0.739,0.687,0.789

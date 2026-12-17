@@ -1,0 +1,19 @@
+Output,Script,Analysis population,Estimator
+scored.csv,01_score.py,all respondents (n = 314),coding and sum scores
+audit/*,02_audit.py,workbook as exported,counts; chi-square and Mann-Whitney tests
+"table1_sample.csv, table2_items.csv",03_descriptives.py,all respondents (n = 314),descriptive statistics
+response_quality*.csv,04_response_quality.py,all respondents (n = 314),"longstring, IRV, Mahalanobis distance"
+"polychoric.csv, reliability.csv, structure_summary.csv",05_reliability.py,all respondents (n = 314),"two-step ML polychoric; alpha, ordinal alpha, minres omega; percentile bootstrap (1,000, seed 42)"
+dif_*.csv,06_dif.py,"all respondents (n = 314); home language n = 298 (English, Yoruba); age n = 313",proportional-odds ordinal logistic regression; LR tests; Nagelkerke delta R2; Benjamini-Hochberg
+validity.csv,07_validity.py,symptoms: all respondents (n = 314); single-item criteria: extended-form respondents (n = 264),"Spearman rho; percentile bootstrap (1,000, seed 42)"
+"incremental_validity.csv, item3_symptom_overlap.csv",07b_incremental_validity.py,symptoms and item overlap: all respondents (n = 314); single-item criteria: extended-form respondents (n = 264),"standardised OLS, delta R2, partial Spearman (rank residuals); percentile bootstrap (1,000, seed 42) (exploratory)"
+group_differences.csv,07_validity.py,all respondents (n = 314) (groupings as in dif_*.csv),Cohen's d; percentile bootstrap
+sensitivity*.csv,08_sensitivity.py,as labelled in each file,as in steps 05-07 (exploratory)
+r/cfa_*.csv,R/01_cfa.R,all respondents (n = 314),"lavaan CFA, WLSMV, ordered indicators, std.lv"
+r/invariance_*.csv,R/02_invariance.R,gender n = 314; home language n = 298,"multi-group CFA, WLSMV, theta parameterisation, Wu-Estabrook identification (semTools::measEq.syntax)"
+r/irt_*.csv,R/03_irt.R,all respondents (n = 314),"mirt graded response models, MML; M2* fit"
+r/home_language_diagnostics/*,R/04_home_language_diagnostics.R,home language n = 298,configural model of R/02_invariance.R; information and vcov eigenvalue diagnostics (diagnostic only)
+r/home_language_sensitivity/*,R/05_home_language_sensitivity.R,home language n = 298,as R/02_invariance.R; baseline and common merge of the top control-item category (exploratory)
+r/latent_validity*.csv,R/06_latent_validity.R,symptoms: all respondents (n = 314); single-item criteria: extended-form respondents (n = 264),"two-factor CFA plus one criterion factor, WLSMV, ordinal indicators (exploratory)"
+"r/robust_*.csv, r/gender_partial_*.csv",R/07_robustness.R,as R/01_cfa.R and R/02_invariance.R,"robust (Savalei) CFI, TLI, RMSEA; invariance refitted with simple equality constraints; gender partial invariance for item 3"
+r/lordif_results.csv,R/03_irt.R,gender n = 314; home language n = 298,"lordif, GRM-matched ordinal logistic regression"

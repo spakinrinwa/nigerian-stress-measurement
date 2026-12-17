@@ -1,0 +1,97 @@
+"Comparison","Parameter","Item","Index","Value"
+"Gender","loading","PSS_1",NA,0.57315344520747
+"Gender","loading","PSS_2",NA,0.555330078246859
+"Gender","loading","PSS_3",NA,0.692827523744152
+"Gender","loading","PSS_4",NA,0.468689579551875
+"Gender","loading","PSS_5",NA,0.771501279394615
+"Gender","loading","PSS_6",NA,0.549006357955936
+"Gender","loading","PSS_7",NA,0.472486669730575
+"Gender","loading","PSS_8",NA,0.65956791620742
+"Gender","loading","PSS_9",NA,0.558573170786397
+"Gender","loading","PSS_10",NA,0.677240395502047
+"Gender","threshold","PSS_1",1,-1.66686424846372
+"Gender","threshold","PSS_1",2,-1.13882280010492
+"Gender","threshold","PSS_1",3,0.480920153761707
+"Gender","threshold","PSS_1",4,1.23572578511359
+"Gender","threshold","PSS_2",1,-1.77176773209635
+"Gender","threshold","PSS_2",2,-0.921694599949613
+"Gender","threshold","PSS_2",3,0.324944693878104
+"Gender","threshold","PSS_2",4,1.23572578511359
+"Gender","threshold","PSS_3",1,-1.25304018435762
+"Gender","threshold","PSS_3",2,-0.095941695626559
+"Gender","threshold","PSS_3",3,0.709995371569856
+"Gender","threshold","PSS_4",1,-0.341823030741537
+"Gender","threshold","PSS_4",2,0.419077853215981
+"Gender","threshold","PSS_4",3,1.69978180863603
+"Gender","threshold","PSS_5",1,-0.971679152952104
+"Gender","threshold","PSS_5",2,-0.103964586352885
+"Gender","threshold","PSS_5",3,1.32638146274556
+"Gender","threshold","PSS_6",1,-1.55051019563139
+"Gender","threshold","PSS_6",2,-0.921694599949613
+"Gender","threshold","PSS_6",3,0.517086837682098
+"Gender","threshold","PSS_6",4,1.27073860698951
+"Gender","threshold","PSS_7",1,-0.839348302319338
+"Gender","threshold","PSS_7",2,0.0239509674935405
+"Gender","threshold","PSS_7",3,1.21877412128339
+"Gender","threshold","PSS_7",4,2.49098768535023
+"Gender","threshold","PSS_8",1,-1.03780025665793
+"Gender","threshold","PSS_8",2,-0.333371990810225
+"Gender","threshold","PSS_8",3,1.01082141652608
+"Gender","threshold","PSS_8",4,2.07252442844965
+"Gender","threshold","PSS_9",1,-1.90082574485089
+"Gender","threshold","PSS_9",2,-0.921694599949613
+"Gender","threshold","PSS_9",3,0.299798040345134
+"Gender","threshold","PSS_9",4,1.05157707442517
+"Gender","threshold","PSS_10",1,-1.16990744732849
+"Gender","threshold","PSS_10",2,0.192776819948932
+"Gender","threshold","PSS_10",3,0.933971738703879
+"Gender","factor correlation","Dis~~Con",NA,-0.0108228393799116
+"Home language","loading","PSS_1",NA,0.5710362057238
+"Home language","loading","PSS_2",NA,0.550911405331501
+"Home language","loading","PSS_3",NA,0.711376498519145
+"Home language","loading","PSS_4",NA,0.493060374884242
+"Home language","loading","PSS_5",NA,0.7893950052941
+"Home language","loading","PSS_6",NA,0.537382640170596
+"Home language","loading","PSS_7",NA,0.460568924332216
+"Home language","loading","PSS_8",NA,0.632154491393722
+"Home language","loading","PSS_9",NA,0.552068286474168
+"Home language","loading","PSS_10",NA,0.697277254618837
+"Home language","threshold","PSS_1",1,-1.6416086159321
+"Home language","threshold","PSS_1",2,-1.10662434811717
+"Home language","threshold","PSS_1",3,0.49946808566918
+"Home language","threshold","PSS_1",4,1.25893533043099
+"Home language","threshold","PSS_2",1,-1.74757923981475
+"Home language","threshold","PSS_2",2,-0.898108858473985
+"Home language","threshold","PSS_2",3,0.334165026209914
+"Home language","threshold","PSS_2",4,1.22261138732413
+"Home language","threshold","PSS_3",1,-2.0509844984416
+"Home language","threshold","PSS_3",2,-1.22261138732413
+"Home language","threshold","PSS_3",3,-0.0673429003634296
+"Home language","threshold","PSS_3",4,0.711926862026446
+"Home language","threshold","PSS_4",1,-0.334165026209914
+"Home language","threshold","PSS_4",2,0.433805716360609
+"Home language","threshold","PSS_4",3,1.71009491936705
+"Home language","threshold","PSS_5",1,-0.949666219950864
+"Home language","threshold","PSS_5",2,-0.084214479585271
+"Home language","threshold","PSS_5",3,1.31675887132498
+"Home language","threshold","PSS_5",4,2.21375499417345
+"Home language","threshold","PSS_6",1,-1.52396770612663
+"Home language","threshold","PSS_6",2,-0.898108858473985
+"Home language","threshold","PSS_6",3,0.528264977214026
+"Home language","threshold","PSS_6",4,1.3370446775947
+"Home language","threshold","PSS_7",1,-0.836836346822316
+"Home language","threshold","PSS_7",2,-0.00841160347016864
+"Home language","threshold","PSS_7",3,1.20503984727478
+"Home language","threshold","PSS_8",1,-1.01790136640641
+"Home language","threshold","PSS_8",2,-0.307596660338705
+"Home language","threshold","PSS_8",3,1.01790136640641
+"Home language","threshold","PSS_8",4,2.0509844984416
+"Home language","threshold","PSS_9",1,-1.87784271741639
+"Home language","threshold","PSS_9",2,-0.885589213439133
+"Home language","threshold","PSS_9",3,0.343072891727906
+"Home language","threshold","PSS_9",4,1.10662434811717
+"Home language","threshold","PSS_10",1,-2.0509844984416
+"Home language","threshold","PSS_10",2,-1.13820819618134
+"Home language","threshold","PSS_10",3,0.229099031358114
+"Home language","threshold","PSS_10",4,0.936543768245258
+"Home language","factor correlation","Dis~~Con",NA,-0.0184931970657344

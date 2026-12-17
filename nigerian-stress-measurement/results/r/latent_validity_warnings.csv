@@ -1,0 +1,22 @@
+"Model","Warning"
+"Stress symptoms",""
+"Physical exhaustion","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 2.008942e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Sleep quality","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 2.988733e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Mental wellbeing","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 2.441197e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Quality-of-life satisfaction","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 3.088788e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Social support","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 2.129960e-17) 
+   is close to zero. This may be a symptom that the model is not identified."

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software archive."
+title: "Psychometric evaluation of adapted Perceived Stress Scale items among Nigerian university students: analysis code"
+type: software
+authors:
+  - family-names: Akinrinwa
+    given-names: Sadura Priscilla
+    orcid: "https://orcid.org/0000-0002-0775-1128"
+    affiliation: "Federal University of Technology, Akure, Nigeria; Biobizkaia Health Research Institute, Barakaldo, Spain"
+version: "1.0.0"
+license: MIT
+keywords:
+  - perceived stress
+  - measurement invariance
+  - differential item functioning
+  - confirmatory factor analysis
+  - university students
+  - Nigeria

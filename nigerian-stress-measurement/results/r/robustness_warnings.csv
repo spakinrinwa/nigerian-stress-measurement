@@ -1,0 +1,24 @@
+"Model","Warning"
+"CFA M1_one_factor",""
+"CFA M2_two_factor",""
+"CFA M3_bifactor","lavaan->lav_test_sb():  
+   could not invert information matrix needed for robust test statistic | lavaan->lav_object_post_check():  
+   some estimated ov variances are negative"
+"CFA M4_wording",""
+"CFA M5_one_factor_RI",""
+"CFA M6_two_factor_RI","lavaan->lav_object_post_check():  
+   some estimated lv variances are negative"
+"Gender / configural",""
+"Gender / thresholds",""
+"Gender / metric",""
+"Gender / scalar",""
+"Home language / configural","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 9.367100e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Home language / thresholds",""
+"Home language / metric",""
+"Home language / scalar",""
+"Gender / item 3 thresholds free",""
+"Gender / item 3 thresholds and loading free",""
+"Gender / item 3 left out",""

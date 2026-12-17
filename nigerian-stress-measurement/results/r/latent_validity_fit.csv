@@ -1,0 +1,7 @@
+"Model","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","rmsea.ci.lower.scaled","rmsea.ci.upper.scaled","srmr","cfi.robust","tli.robust","rmsea.robust","converged"
+"Stress symptoms",240.6658,116,0,0.9291,0.9168,0.0586,0.0481,0.069,0.0636,0.8823,0.862,0.0686,TRUE
+"Physical exhaustion",119.2968,42,0,0.9011,0.8705,0.0837,0.0662,0.1015,0.068,0.8658,0.8243,0.0915,TRUE
+"Sleep quality",111.4799,42,0,0.9015,0.871,0.0793,0.0616,0.0973,0.0652,0.8715,0.8318,0.0852,TRUE
+"Mental wellbeing",113.1485,42,0,0.9055,0.8763,0.0803,0.0626,0.0983,0.0657,0.8675,0.8265,0.0905,TRUE
+"Quality-of-life satisfaction",121.0192,42,0,0.891,0.8573,0.0846,0.0672,0.1024,0.0685,0.8559,0.8113,0.0922,TRUE
+"Social support",113.4855,42,0,0.8998,0.8688,0.0804,0.0628,0.0984,0.0665,0.8689,0.8284,0.086,TRUE

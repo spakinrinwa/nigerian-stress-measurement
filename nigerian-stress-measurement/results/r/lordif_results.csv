@@ -1,0 +1,21 @@
+"Grouping","Subscale","Item","p_combined","p_uniform","p_nonuniform","dR2_McFadden","dR2_Nagelkerke","flagged"
+"Gender","Distress","PSS_1",0.6317,0.5858,0.4304,0.0018,0.0025,FALSE
+"Gender","Distress","PSS_2",0.3069,0.1978,0.4013,0.0028,0.0051,FALSE
+"Gender","Distress","PSS_3",0.0412,0.0318,0.1831,0.0096,0.0125,FALSE
+"Gender","Distress","PSS_6",1e-04,0.0063,0.0011,0.0239,0.0339,TRUE
+"Gender","Distress","PSS_9",0.6566,0.6388,0.4307,0.001,0.0019,FALSE
+"Gender","Distress","PSS_10",0.9159,0.6975,0.8753,3e-04,3e-04,FALSE
+"Gender","Control","PSS_4",0.215,0.3328,0.1439,0.0045,0.0083,FALSE
+"Gender","Control","PSS_5",0.3874,0.3507,0.3112,0.0024,0.0015,FALSE
+"Gender","Control","PSS_7",0.1589,0.0885,0.3777,0.0045,0.0091,FALSE
+"Gender","Control","PSS_8",0.4154,0.6797,0.2078,0.0022,0.0027,FALSE
+"Home language","Distress","PSS_1",0.1998,0.4818,0.0987,0.0043,0.0073,FALSE
+"Home language","Distress","PSS_2",0.0057,0.0018,0.4542,0.0137,0.0245,TRUE
+"Home language","Distress","PSS_3",0.8717,0.6274,0.8435,4e-04,4e-04,FALSE
+"Home language","Distress","PSS_6",0.0694,0.0712,0.1493,0.0068,0.0126,FALSE
+"Home language","Distress","PSS_9",0.8083,0.5463,0.8042,6e-04,0.001,FALSE
+"Home language","Distress","PSS_10",0.2327,0.088,0.9376,0.0039,0.0044,FALSE
+"Home language","Control","PSS_4",0.2838,0.9281,0.113,0.0035,0.0066,FALSE
+"Home language","Control","PSS_5",0.1946,0.2022,0.1993,0.0044,0.0027,FALSE
+"Home language","Control","PSS_7",0.5394,0.3503,0.5474,0.0016,0.0032,FALSE
+"Home language","Control","PSS_8",0.7132,0.4359,0.7928,9e-04,0.0012,FALSE

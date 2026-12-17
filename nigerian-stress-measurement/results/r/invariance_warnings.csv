@@ -1,0 +1,12 @@
+"Model","Warning"
+"Gender / configural",""
+"Gender / thresholds",""
+"Gender / metric",""
+"Gender / scalar",""
+"Home language / configural","lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 9.367100e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"Home language / thresholds",""
+"Home language / metric",""
+"Home language / scalar",""

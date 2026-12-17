@@ -1,0 +1,19 @@
+"Condition_id","Comparison","Condition","Item","Type","Size","Modified_group","Threshold_shifted","Population_value","Modified_value","Seed_group1","Seed_group2"
+"c01","Gender","Fully invariant","none","invariant",0,"Women",NA,NA,NA,853315193,601901350
+"c02","Gender","Item 3 loading -0.2","PSS_3","loading",0.2,"Women",NA,0.692827523744152,0.492827523744152,237766255,2002443372
+"c03","Gender","Item 3 loading -0.3","PSS_3","loading",0.3,"Women",NA,0.692827523744152,0.392827523744152,1084462256,25473311
+"c04","Gender","Item 3 threshold +0.25 SD","PSS_3","threshold",0.25,"Women",2,-0.095941695626559,0.154058304373441,992729402,660691800
+"c05","Gender","Item 3 threshold +0.50 SD","PSS_3","threshold",0.5,"Women",2,-0.095941695626559,0.404058304373441,194117711,1364984942
+"c06","Gender","Item 7 loading -0.2","PSS_7","loading",0.2,"Women",NA,0.472486669730575,0.272486669730575,1466980332,998838198
+"c07","Gender","Item 7 loading -0.3","PSS_7","loading",0.3,"Women",NA,0.472486669730575,0.172486669730575,1771122558,1763779549
+"c08","Gender","Item 7 threshold +0.25 SD","PSS_7","threshold",0.25,"Women",2,0.0239509674935405,0.273950967493541,23370252,1765223653
+"c09","Gender","Item 7 threshold +0.50 SD","PSS_7","threshold",0.5,"Women",2,0.0239509674935405,0.523950967493541,992936995,369847555
+"c10","Home language","Fully invariant","none","invariant",0,"English",NA,NA,NA,904034858,1094480484
+"c11","Home language","Item 3 loading -0.2","PSS_3","loading",0.2,"English",NA,0.711376498519145,0.511376498519145,1594351602,1866559661
+"c12","Home language","Item 3 loading -0.3","PSS_3","loading",0.3,"English",NA,0.711376498519145,0.411376498519145,351996125,1841056617
+"c13","Home language","Item 3 threshold +0.25 SD","PSS_3","threshold",0.25,"English",3,-0.0673429003634296,0.18265709963657,82525317,2026414573
+"c14","Home language","Item 3 threshold +0.50 SD","PSS_3","threshold",0.5,"English",3,-0.0673429003634296,0.43265709963657,1968300777,99596103
+"c15","Home language","Item 7 loading -0.2","PSS_7","loading",0.2,"English",NA,0.460568924332216,0.260568924332216,1033505728,1966158718
+"c16","Home language","Item 7 loading -0.3","PSS_7","loading",0.3,"English",NA,0.460568924332216,0.160568924332216,1281680709,283800733
+"c17","Home language","Item 7 threshold +0.25 SD","PSS_7","threshold",0.25,"English",2,-0.00841160347016864,0.241588396529831,1715672384,559838993
+"c18","Home language","Item 7 threshold +0.50 SD","PSS_7","threshold",0.5,"English",2,-0.00841160347016864,0.491588396529831,310880649,1623089411

@@ -1,0 +1,11 @@
+"Subscale","Item","merged_categories","p_refit","p_lordif","dR2_refit","dR2_lordif","flagged_by_lordif"
+"Distress","PSS_1",3,0.6317,0.6317,0.0025,0.0025,FALSE
+"Distress","PSS_2",5,0.3069,0.3069,0.0051,0.0051,FALSE
+"Distress","PSS_3",3,0.04116,0.0412,0.0125,0.0125,FALSE
+"Distress","PSS_6",4,0.0001193,1e-04,0.0339,0.0339,TRUE
+"Distress","PSS_9",4,0.6566,0.6566,0.0019,0.0019,FALSE
+"Distress","PSS_10",3,0.9159,0.9159,3e-04,3e-04,FALSE
+"Control","PSS_4",3,0.215,0.215,0.0083,0.0083,FALSE
+"Control","PSS_5",4,0.3874,0.3874,0.0015,0.0015,FALSE
+"Control","PSS_7",4,0.1589,0.1589,0.0091,0.0091,FALSE
+"Control","PSS_8",4,0.4154,0.4154,0.0027,0.0027,FALSE

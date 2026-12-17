@@ -1,0 +1,22 @@
+{
+  "title": "Psychometric evaluation of adapted Perceived Stress Scale items among Nigerian university students: analysis code",
+  "upload_type": "software",
+  "description": "Python and R code, with aggregate results, for a psychometric evaluation of ten items adapted from the 10-item Perceived Stress Scale among 314 Nigerian university students: competing confirmatory factor models, reliability, measurement invariance across gender and home language, differential item functioning, convergent validity and a Monte Carlo study of the power of the invariance tests. The questionnaire responses are not included.",
+  "creators": [
+    {
+      "name": "Akinrinwa, Sadura Priscilla",
+      "orcid": "0000-0002-0775-1128",
+      "affiliation": "Federal University of Technology, Akure, Nigeria; Biobizkaia Health Research Institute, Barakaldo, Spain"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "perceived stress",
+    "measurement invariance",
+    "differential item functioning",
+    "confirmatory factor analysis",
+    "university students",
+    "Nigeria"
+  ],
+  "access_right": "open"
+}

@@ -1,0 +1,11 @@
+"Variant","Comparison","LRT_p","dCFI","dRMSEA","LRT_support","Index_support"
+"baseline","configural to thresholds",0.836616234282351,-0.00105436732339603,-0.0110305252430285,TRUE,TRUE
+"baseline","thresholds to metric",0.101147937631899,-0.000354665410824406,-0.00387645096336506,TRUE,TRUE
+"baseline","metric to scalar",0.0223748358311065,-0.00869836404130586,-0.000891718600296104,FALSE,TRUE
+"alternative_factor_ID","configural to thresholds",,,,,
+"alternative_factor_ID","thresholds to metric",0.101147883456164,-0.000625052740405696,-0.00401490766290558,TRUE,TRUE
+"alternative_factor_ID","metric to scalar",0.0210008937761754,-0.0102171659427333,-0.00142034832643567,FALSE,FALSE
+"collapse_upper_control","configural to thresholds",0.733768243785724,-0.0026724691768778,-0.00898704055487647,TRUE,TRUE
+"collapse_upper_control","thresholds to metric",0.12449253629548,0.000652214362993897,-0.00419168659268114,TRUE,TRUE
+"collapse_upper_control","metric to scalar",0.0222668818651862,-0.0096993907219548,-0.000565838161946428,FALSE,TRUE
+"exclude_PSS_7","metric to scalar",0.0156621984145686,-0.0133725796034413,0.00261174569160305,FALSE,FALSE

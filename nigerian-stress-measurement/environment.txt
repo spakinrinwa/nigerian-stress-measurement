@@ -1,0 +1,8 @@
+# Python (tested with Python 3.14.7)
+numpy==2.4.6
+scipy==1.18.1
+pandas==3.0.5
+openpyxl==3.1.5
+# R (versions are written to outputs/r/session_info.txt when R/run_all.R runs)
+#   lavaan, semTools, mirt, lordif  -> install with: Rscript R/00_install.R
+#   tested with R 4.6.1, lavaan 0.7-3, semTools 0.5-10, mirt 1.48, lordif 0.4.2

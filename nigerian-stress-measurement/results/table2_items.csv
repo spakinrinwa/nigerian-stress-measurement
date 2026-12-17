@@ -1,0 +1,11 @@
+Item,Subscale,Reverse-scored,% never,% almost never,% sometimes,% fairly often,% very often,Mean,SD,Skewness,Excess kurtosis,Item-rest r
+PSS_1,Distress,False,4.8,8.0,55.7,20.7,10.8,2.25,0.92,-0.05,0.47,0.44
+PSS_2,Distress,False,3.8,14.0,44.9,26.4,10.8,2.26,0.96,-0.07,-0.14,0.44
+PSS_3,Distress,False,1.9,8.6,35.7,29.9,23.9,2.65,1.0,-0.25,-0.51,0.55
+PSS_4,Control,True,0.3,4.1,29.3,29.6,36.6,1.02,0.93,0.37,-0.86,0.37
+PSS_5,Control,True,1.3,8.0,44.9,29.3,16.6,1.48,0.91,-0.03,-0.33,0.51
+PSS_6,Distress,False,6.1,11.8,51.9,20.1,10.2,2.17,0.97,-0.06,0.16,0.43
+PSS_7,Control,True,0.6,10.5,37.9,30.9,20.1,1.41,0.95,0.04,-0.73,0.38
+PSS_8,Control,True,1.9,13.7,47.5,22.0,15.0,1.66,0.96,-0.16,-0.37,0.43
+PSS_9,Distress,False,2.9,15.0,43.9,23.6,14.6,2.32,0.99,0.05,-0.4,0.44
+PSS_10,Distress,False,1.9,10.2,45.5,24.8,17.5,2.46,0.96,0.04,-0.4,0.53

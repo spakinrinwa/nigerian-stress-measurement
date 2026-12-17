@@ -1,0 +1,3 @@
+Item,Grouping,Score,d_focal_minus_reference,mean_reference,mean_focal
+PSS_3,Gender,"Distress, all items",0.574,13.38,15.5
+PSS_3,Gender,"Distress, without PSS_3",0.5,10.93,12.47

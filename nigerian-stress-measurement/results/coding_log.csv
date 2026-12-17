@@ -1,0 +1,30 @@
+Grouping,Answer,n,Group
+Gender,Male,206,Men
+Gender,Female,108,Women
+Home language,Yoruba,159,Yoruba
+Home language,English,139,English
+Home language,Igbo,5,excluded
+Home language,Hausa,4,excluded
+Home language,Ijaw,1,excluded
+Home language,Both English and yoruba,1,excluded
+Home language,Igbira,1,excluded
+Home language,Igala,1,excluded
+Home language,Eloyi,1,excluded
+Home language,Tiv,1,excluded
+Home language,Ebira,1,excluded
+Level,200 LVL,98,100-200 level
+Level,500 LVL,67,300 level and above
+Level,300 LVL,53,300 level and above
+Level,100 LVL,38,100-200 level
+Level,400 LVL,31,300 level and above
+Level,POSTGRADUATE,27,300 level and above
+Age,16-20,149,16-20 years
+Age,21-25,131,21 years and over
+Age,26-30,31,21 years and over
+Age,"21-25, 26-30",2,21 years and over
+Age,"16-20, 21-25",1,excluded
+Accommodation,Off-campus Hostel,209,Off campus or with family
+Accommodation,On-campus Hostel,77,On-campus hostel
+Accommodation,With Family,25,Off campus or with family
+Accommodation,My house,2,Off campus or with family
+Accommodation,Off-campus apartment,1,Off campus or with family

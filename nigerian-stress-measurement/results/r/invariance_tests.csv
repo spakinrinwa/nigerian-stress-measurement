@@ -1,0 +1,7 @@
+"Grouping","Comparison","LRT_p","dCFI","dRMSEA","LRT_support","Fit_index_support","Criteria_disagree","Decision"
+"Gender","configural -> thresholds",0.75900937204821,-0.000568972298977233,-0.00783283601304173,TRUE,TRUE,FALSE,"Supported by both"
+"Gender","thresholds -> metric",0.187213525688077,0.00101083373157551,-0.00358167026529518,TRUE,TRUE,FALSE,"Supported by both"
+"Gender","metric -> scalar",0.114639097567058,-0.00286281447189618,-0.00183256904172005,TRUE,TRUE,FALSE,"Supported by both"
+"Home language","configural -> thresholds",0.836616234282351,-0.00105436732339603,-0.0110305252430285,TRUE,TRUE,FALSE,"Supported by both"
+"Home language","thresholds -> metric",0.101147937631899,-0.000354665410824406,-0.00387645096336506,TRUE,TRUE,FALSE,"Supported by both"
+"Home language","metric -> scalar",0.0223748358311065,-0.00869836404130586,-0.000891718600296104,FALSE,TRUE,TRUE,"Mixed evidence"

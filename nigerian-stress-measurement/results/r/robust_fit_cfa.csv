@@ -1,0 +1,7 @@
+"Model","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","rmsea.scaled","cfi.robust","tli.robust","rmsea.robust","rmsea.ci.lower.robust","rmsea.ci.upper.robust","srmr"
+"M1_one_factor",458.5739,35,0,0.448,0.1966,0.5929,0.4765,0.1577,0.1421,0.1736,0.1297
+"M2_two_factor",94.2534,34,0,0.9215,0.0752,0.8788,0.8396,0.0873,0.07,0.1051,0.0626
+"M3_bifactor",NA,25,NA,NA,NA,NA,NA,NA,NA,NA,0.0427
+"M4_wording",81.7459,31,0,0.9339,0.0723,0.891,0.8417,0.0867,0.0684,0.1056,0.0535
+"M5_one_factor_RI",117.6262,34,0,0.891,0.0886,0.8459,0.7961,0.0984,0.0808,0.1166,0.064
+"M6_two_factor_RI",87.42,33,0,0.9291,0.0726,0.8719,0.8254,0.0911,0.073,0.1097,0.0566

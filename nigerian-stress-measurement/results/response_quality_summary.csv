@@ -1,0 +1,8 @@
+,value
+n,314
+straight-lining (all ten raw answers identical),8
+multivariate outliers (p < 0.001),2
+flagged by either,9
+"longstring, median (max)",3 (10)
+"acquiescence index, mean (SD)",2.48 (0.46)
+"Spearman rho, raw negative-item mean with raw positive-item mean",-0.058

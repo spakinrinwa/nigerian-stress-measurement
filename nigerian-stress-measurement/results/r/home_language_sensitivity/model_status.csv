@@ -1,0 +1,39 @@
+"Variant","Step","N","English","Yoruba","ID_fac","Converged","Error","Warnings"
+"baseline","configural",298,139,159,"std.lv",TRUE,,"lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= 9.367100e-17) 
+   is close to zero. This may be a symptom that the model is not identified."
+"baseline","thresholds",298,139,159,"std.lv",TRUE,,""
+"baseline","metric",298,139,159,"std.lv",TRUE,,""
+"baseline","scalar",298,139,159,"std.lv",TRUE,,""
+"alternative_factor_ID","configural",298,139,159,"UL",TRUE,,"For factors measured only by categorical indicators, constraints on intercepts are insufficient to identify latent means when the intercepts are already fixed to zero in order to identify latent item scales.  To preventunderidentified models, it is recommended to instead set ID.fac = ""std.lv"". | lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -3.447298e+06) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified. | lavaan->lav_test_sb():  
+   could not invert information matrix needed for robust test statistic"
+"alternative_factor_ID","thresholds",298,139,159,"UL",TRUE,,"For factors measured only by categorical indicators, constraints on intercepts are insufficient to identify latent means when the intercepts are already fixed to zero in order to identify latent item scales.  To preventunderidentified models, it is recommended to instead set ID.fac = ""std.lv"". | lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -1.143351e+03) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified."
+"alternative_factor_ID","metric",298,139,159,"UL",TRUE,,"For factors measured only by categorical indicators, constraints on intercepts are insufficient to identify latent means when the intercepts are already fixed to zero in order to identify latent item scales.  To preventunderidentified models, it is recommended to instead set ID.fac = ""std.lv"". | lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -8.544295e-03) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified."
+"alternative_factor_ID","scalar",298,139,159,"UL",TRUE,,"For factors measured only by categorical indicators, constraints on intercepts are insufficient to identify latent means when the intercepts are already fixed to zero in order to identify latent item scales.  To preventunderidentified models, it is recommended to instead set ID.fac = ""std.lv""."
+"collapse_upper_control","configural",298,139,159,"std.lv",TRUE,,""
+"collapse_upper_control","thresholds",298,139,159,"std.lv",TRUE,,""
+"collapse_upper_control","metric",298,139,159,"std.lv",TRUE,,""
+"collapse_upper_control","scalar",298,139,159,"std.lv",TRUE,,""
+"exclude_PSS_7","configural",298,139,159,"std.lv",TRUE,,"lavaan->lav_model_vcov():  
+   The variance-covariance matrix of the estimated parameters (vcov) does not 
+   appear to be positive definite! The smallest eigenvalue (= -1.829869e+03) 
+   is smaller than zero. This may be a symptom that the model is not 
+   identified. | lavaan->lav_test_sb():  
+   could not invert information matrix needed for robust test statistic"
+"exclude_PSS_7","thresholds",298,139,159,"std.lv",FALSE,,"lavaan->lav_step11_estoptim():  
+   the optimizer warns that a solution has NOT been found!"
+"exclude_PSS_7","metric",298,139,159,"std.lv",TRUE,,""
+"exclude_PSS_7","scalar",298,139,159,"std.lv",TRUE,,""

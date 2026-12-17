@@ -1,0 +1,7 @@
+"Grouping","Comparison","dchisq","ddf","LRT_p","dCFI_robust","dRMSEA_robust","Decision"
+"Gender","configural -> thresholds",11.78,16,0.759,0.0631,0.0079,"Supported by both"
+"Gender","thresholds -> metric",11.263,8,0.1872,-0.0148,-0.0036,"Mixed evidence"
+"Gender","metric -> scalar",12.92,8,0.1146,0.0172,4e-04,"Supported by both"
+"Home language","configural -> thresholds",12.202,18,0.8366,0.0577,0.0091,"Supported by both"
+"Home language","thresholds -> metric",13.325,8,0.1011,-0.006,-0.0068,"Supported by both"
+"Home language","metric -> scalar",17.851,8,0.02237,0.0147,2e-04,"Mixed evidence"

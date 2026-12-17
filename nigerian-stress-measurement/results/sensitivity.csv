@@ -1,0 +1,29 @@
+,Full sample,Without PSS_3,Without 9 flagged respondents
+n,314.0,314.0,305.0
+mean polychoric between subscales,-0.006,-0.006,0.042
+"Pearson r, distress with control",-0.008,-0.008,0.092
+Distress: alpha,0.737,0.676,0.708
+Distress: ordinal omega,0.774,0.716,0.748
+Distress: rho with Symptoms,0.523,0.486,0.509
+Distress: rho with Physical exhaustion,0.353,0.316,0.342
+Distress: rho with Sleep quality,-0.174,-0.164,-0.149
+Distress: rho with Mental wellbeing,-0.328,-0.308,-0.311
+Distress: rho with Quality-of-life satisfaction,-0.215,-0.202,-0.191
+Distress: rho with Social support,-0.113,-0.122,-0.095
+Control: alpha,0.639,0.639,0.608
+Control: ordinal omega,0.69,0.69,0.66
+Control: rho with Symptoms,0.142,0.142,0.174
+Control: rho with Physical exhaustion,-0.017,-0.017,0.01
+Control: rho with Sleep quality,0.059,0.059,0.024
+Control: rho with Mental wellbeing,-0.193,-0.193,-0.237
+Control: rho with Quality-of-life satisfaction,-0.111,-0.111,-0.152
+Control: rho with Social support,-0.099,-0.099,-0.125
+Total: alpha,0.632,0.573,0.648
+Total: ordinal omega,0.611,0.492,0.661
+Total: rho with Symptoms,0.488,0.44,0.476
+Total: rho with Physical exhaustion,0.271,0.219,0.27
+Total: rho with Sleep quality,-0.129,-0.101,-0.116
+Total: rho with Mental wellbeing,-0.376,-0.359,-0.367
+Total: rho with Quality-of-life satisfaction,-0.249,-0.225,-0.236
+Total: rho with Social support,-0.131,-0.135,-0.12
+"Total: ordinal omega, two-factor",0.739,0.696,0.737

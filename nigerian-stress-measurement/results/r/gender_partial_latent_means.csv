@@ -1,0 +1,9 @@
+"Model","Focal_group","lhs","est","se","z","pvalue","ci.lower","ci.upper"
+"Full scalar invariance (as in R/02)","Women","Dis",0.652,0.131,4.97,6.694e-07,0.395,0.909
+"Full scalar invariance (as in R/02)","Women","Con",-0.079,0.149,-0.529,0.5965,-0.37,0.213
+"Item 3 thresholds free","Women","Dis",0.595,0.136,4.358,1.312e-05,0.327,0.862
+"Item 3 thresholds free","Women","Con",-0.079,0.149,-0.53,0.5964,-0.37,0.213
+"Item 3 thresholds and loading free","Women","Dis",0.603,0.141,4.282,1.852e-05,0.327,0.879
+"Item 3 thresholds and loading free","Women","Con",-0.079,0.149,-0.533,0.5941,-0.37,0.212
+"Item 3 left out (five distress items)","Women","Dis",0.599,0.143,4.202,2.646e-05,0.32,0.878
+"Item 3 left out (five distress items)","Women","Con",-0.08,0.148,-0.541,0.5882,-0.37,0.21

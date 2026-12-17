@@ -1,0 +1,5 @@
+"Comparison","dchisq","ddf","p"
+"M2_two_factor vs M1_one_factor",115.072,1,7.588e-27
+"M4_wording vs M1_one_factor",252.002,4,2.412e-53
+"M3_bifactor vs M1_one_factor",NA,NA,NA
+"M5_one_factor_RI vs M1_one_factor",131.389,1,2.035e-30

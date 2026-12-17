@@ -1,0 +1,16 @@
+Grouping,Score,Reference,n_ref,mean_ref,sd_ref,Focal,n_focal,mean_focal,sd_focal,d,lo,hi
+Gender,Distress,Men,206,13.383,3.882,Women,108,15.5,3.283,0.574,0.354,0.822
+Gender,Control,Men,206,5.612,2.618,Women,108,5.472,2.537,-0.054,-0.293,0.155
+Gender,Total,Men,206,18.995,4.633,Women,108,20.972,4.246,0.439,0.215,0.677
+Home language,Distress,English,139,14.173,3.828,Yoruba,159,13.805,3.811,-0.096,-0.324,0.132
+Home language,Control,English,139,5.511,2.454,Yoruba,159,5.572,2.741,0.024,-0.215,0.241
+Home language,Total,English,139,19.683,4.595,Yoruba,159,19.377,4.685,-0.066,-0.285,0.148
+Level,Distress,100-200 level,136,13.897,4.03,300 level and above,178,14.275,3.648,0.099,-0.121,0.323
+Level,Control,100-200 level,136,5.412,2.687,300 level and above,178,5.68,2.51,0.104,-0.125,0.322
+Level,Total,100-200 level,136,19.309,4.715,300 level and above,178,19.955,4.493,0.141,-0.068,0.372
+Age,Distress,16-20 years,149,14.054,4.03,21 years and over,164,14.165,3.636,0.029,-0.183,0.242
+Age,Control,16-20 years,149,5.745,2.734,21 years and over,164,5.378,2.435,-0.142,-0.379,0.064
+Age,Total,16-20 years,149,19.799,4.672,21 years and over,164,19.543,4.541,-0.056,-0.275,0.169
+Accommodation,Distress,Off campus or with family,237,13.949,3.898,On-campus hostel,77,14.61,3.532,0.173,-0.06,0.433
+Accommodation,Control,Off campus or with family,237,5.451,2.609,On-campus hostel,77,5.909,2.504,0.177,-0.075,0.426
+Accommodation,Total,Off campus or with family,237,19.401,4.602,On-campus hostel,77,20.519,4.494,0.244,0.006,0.509

@@ -1,0 +1,201 @@
+Item,Grouping,Model,N,converged,method,status,message,iterations,negative_log_likelihood
+PSS_1,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,14,389.1477731201727
+PSS_1,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,16,356.09621125923996
+PSS_1,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,19,353.75233672986684
+PSS_1,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,18,353.6890081804188
+PSS_1,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,15,370.83432841957506
+PSS_1,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,15,339.05722362077495
+PSS_1,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,17,339.0432972751343
+PSS_1,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,18,337.27543088878946
+PSS_1,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,14,389.1477731201727
+PSS_1,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,16,356.09621125923996
+PSS_1,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,19,355.97659239887093
+PSS_1,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,18,355.9409019778631
+PSS_1,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,15,388.56189755733595
+PSS_1,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,15,355.5908214540965
+PSS_1,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,17,353.016195270259
+PSS_1,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,17,352.1531729444642
+PSS_1,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,14,389.1477731201727
+PSS_1,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,16,356.09621125923996
+PSS_1,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,16,354.3584985611389
+PSS_1,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,17,354.30300233887215
+PSS_2,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,12,424.55100105794384
+PSS_2,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,16,389.13567424585517
+PSS_2,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,16,389.00677940015055
+PSS_2,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,16,388.9874114732538
+PSS_2,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,12,405.9091731417115
+PSS_2,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,17,373.09829796048746
+PSS_2,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,16,369.365112908445
+PSS_2,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,18,369.25416311080903
+PSS_2,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,12,424.55100105794384
+PSS_2,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,16,389.13567424585517
+PSS_2,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,16,388.35083576566115
+PSS_2,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,17,388.2824393889268
+PSS_2,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,13,423.74840749983883
+PSS_2,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,17,388.43652045209654
+PSS_2,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,17,387.95780112323894
+PSS_2,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,16,386.8540735744711
+PSS_2,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,12,424.55100105794384
+PSS_2,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,16,389.13567424585517
+PSS_2,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,16,388.79067382500244
+PSS_2,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,18,388.1553873508447
+PSS_3,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,14,426.2180537440529
+PSS_3,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,16,370.13638776090346
+PSS_3,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,18,364.60283068333933
+PSS_3,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,19,360.6998829443237
+PSS_3,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,13,406.60139550397514
+PSS_3,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,16,352.46319975137743
+PSS_3,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,20,352.46273299820825
+PSS_3,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,19,352.4444070747069
+PSS_3,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,14,426.2180537440529
+PSS_3,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,16,370.13638776090346
+PSS_3,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,19,368.67293556379065
+PSS_3,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,20,367.92502318051106
+PSS_3,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,14,425.00821147805885
+PSS_3,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,15,369.04790602634205
+PSS_3,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,19,367.8592991886535
+PSS_3,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,19,367.7458125439022
+PSS_3,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,14,426.2180537440529
+PSS_3,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,16,370.13638776090346
+PSS_3,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,18,370.0644072900938
+PSS_3,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,18,369.97754376761213
+PSS_4,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,10,388.7615592146538
+PSS_4,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,10,365.91863796352425
+PSS_4,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,12,365.15259192922525
+PSS_4,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,13,364.18251221660125
+PSS_4,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,10,368.2996345600299
+PSS_4,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,10,345.0875830254514
+PSS_4,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,12,345.0438142275431
+PSS_4,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,13,344.88303077711146
+PSS_4,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,10,388.7615592146538
+PSS_4,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,10,365.91863796352425
+PSS_4,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,13,365.9154284839278
+PSS_4,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,14,363.92655239392286
+PSS_4,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,10,387.53009427400843
+PSS_4,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,10,365.1126882764829
+PSS_4,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,12,364.5618338527249
+PSS_4,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,13,361.84426975631004
+PSS_4,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,10,388.7615592146538
+PSS_4,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,10,365.91863796352425
+PSS_4,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,12,365.6222491910903
+PSS_4,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,14,363.4582104131025
+PSS_5,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,12,400.0479575109395
+PSS_5,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,11,354.8417841718185
+PSS_5,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,12,354.38888449022437
+PSS_5,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,14,353.44162793043006
+PSS_5,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,12,382.7357933234072
+PSS_5,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,11,338.96815219520795
+PSS_5,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,13,338.6140336992796
+PSS_5,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,13,337.90505880863134
+PSS_5,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,12,400.0479575109395
+PSS_5,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,11,354.8417841718185
+PSS_5,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,13,354.28801746941724
+PSS_5,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,13,354.1981343544607
+PSS_5,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,12,399.2453639528349
+PSS_5,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,11,354.33716600712
+PSS_5,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,13,354.17917986605744
+PSS_5,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,14,353.9392964082889
+PSS_5,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,12,400.0479575109395
+PSS_5,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,11,354.8417841718185
+PSS_5,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,12,354.5427220428843
+PSS_5,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,12,354.0376995963035
+PSS_6,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,13,413.5587748194341
+PSS_6,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,14,379.55501729490675
+PSS_6,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,16,378.76818685643985
+PSS_6,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,16,378.3489436086435
+PSS_6,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,13,392.2222085634168
+PSS_6,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,13,361.0466291944588
+PSS_6,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,16,360.1437252294131
+PSS_6,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,18,359.31882821122474
+PSS_6,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,13,413.5587748194341
+PSS_6,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,14,379.55501729490675
+PSS_6,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,16,378.33094211541146
+PSS_6,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,18,378.32408503757813
+PSS_6,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,12,412.9016523071656
+PSS_6,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,14,379.00663244283817
+PSS_6,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,16,378.99647523814383
+PSS_6,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,17,378.9838434134907
+PSS_6,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,13,413.5587748194341
+PSS_6,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,14,379.55501729490675
+PSS_6,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,16,379.49155318757346
+PSS_6,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,16,378.286940935026
+PSS_7,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,9,415.0582053279112
+PSS_7,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,13,390.98986489300955
+PSS_7,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,14,389.4928223346841
+PSS_7,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,15,389.14600429528406
+PSS_7,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,8,394.3612401521533
+PSS_7,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,12,371.2806604194079
+PSS_7,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,14,370.9086585580338
+PSS_7,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,16,369.814711112581
+PSS_7,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,9,415.0582053279112
+PSS_7,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,13,390.98986489300955
+PSS_7,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,16,389.46297356149944
+PSS_7,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,15,389.45861061833466
+PSS_7,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,9,414.0853163851111
+PSS_7,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,13,390.30195750606765
+PSS_7,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,17,390.2746668762328
+PSS_7,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,15,389.2656039463487
+PSS_7,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,9,415.0582053279112
+PSS_7,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,13,390.98986489300955
+PSS_7,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,14,390.98741291436
+PSS_7,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,15,390.9867171423655
+PSS_8,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,10,414.12895010154386
+PSS_8,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,12,382.6354956330433
+PSS_8,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,13,382.62392519973525
+PSS_8,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,15,381.9573572382985
+PSS_8,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,11,395.70433755582576
+PSS_8,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,13,366.6240142862097
+PSS_8,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,13,366.3623573492085
+PSS_8,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,15,366.28180185923657
+PSS_8,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,10,414.12895010154386
+PSS_8,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,12,382.6354956330433
+PSS_8,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,13,382.5535206775744
+PSS_8,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,15,382.26574077224734
+PSS_8,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,10,412.1306321723416
+PSS_8,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,12,381.1854477142195
+PSS_8,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,13,381.1810116246237
+PSS_8,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,14,381.18098731190736
+PSS_8,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,10,414.12895010154386
+PSS_8,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,12,382.6354956330433
+PSS_8,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,12,382.634975253647
+PSS_8,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,15,380.73822109005494
+PSS_9,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,14,429.998109411492
+PSS_9,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,17,396.0550875938818
+PSS_9,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,16,395.35303670454067
+PSS_9,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,17,395.0788333045317
+PSS_9,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,15,406.87693946695026
+PSS_9,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,16,376.48572740262176
+PSS_9,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,16,375.82832749732097
+PSS_9,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,17,375.4432318964012
+PSS_9,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,14,429.998109411492
+PSS_9,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,17,396.0550875938818
+PSS_9,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,16,395.58924368494934
+PSS_9,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,20,394.89165836849384
+PSS_9,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,13,428.5475881686445
+PSS_9,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,16,394.54860397942866
+PSS_9,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,16,394.3309058482074
+PSS_9,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,19,394.2573680343355
+PSS_9,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,14,429.998109411492
+PSS_9,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,17,396.0550875938818
+PSS_9,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,17,395.57425121952457
+PSS_9,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,19,395.53007511655824
+PSS_10,Gender,M0,314,True,BFGS,0,Optimization terminated successfully.,18,413.7418960734915
+PSS_10,Gender,M1,314,True,BFGS,0,Optimization terminated successfully.,18,361.2092329284352
+PSS_10,Gender,M2,314,True,BFGS,0,Optimization terminated successfully.,18,359.56195294408656
+PSS_10,Gender,M3,314,True,BFGS,0,Optimization terminated successfully.,20,358.91205064901027
+PSS_10,Home language,M0,298,True,BFGS,0,Optimization terminated successfully.,15,393.2594044122674
+PSS_10,Home language,M1,298,True,BFGS,0,Optimization terminated successfully.,17,342.23946562041317
+PSS_10,Home language,M2,298,True,BFGS,0,Optimization terminated successfully.,17,340.0066527204363
+PSS_10,Home language,M3,298,True,BFGS,0,Optimization terminated successfully.,20,339.9358049342489
+PSS_10,Level,M0,314,True,BFGS,0,Optimization terminated successfully.,18,413.7418960734915
+PSS_10,Level,M1,314,True,BFGS,0,Optimization terminated successfully.,18,361.2092329284352
+PSS_10,Level,M2,314,True,BFGS,0,Optimization terminated successfully.,18,360.50824946550455
+PSS_10,Level,M3,314,True,BFGS,0,Optimization terminated successfully.,19,360.50129484681474
+PSS_10,Age,M0,313,True,BFGS,0,Optimization terminated successfully.,15,412.9534370851554
+PSS_10,Age,M1,313,True,BFGS,0,Optimization terminated successfully.,18,360.5069978794776
+PSS_10,Age,M2,313,True,BFGS,0,Optimization terminated successfully.,19,359.6618180371275
+PSS_10,Age,M3,313,True,BFGS,0,Optimization terminated successfully.,18,359.5395049339233
+PSS_10,Accommodation,M0,314,True,BFGS,0,Optimization terminated successfully.,18,413.7418960734915
+PSS_10,Accommodation,M1,314,True,BFGS,0,Optimization terminated successfully.,18,361.2092329284352
+PSS_10,Accommodation,M2,314,True,BFGS,0,Optimization terminated successfully.,19,361.01686618885094
+PSS_10,Accommodation,M3,314,True,BFGS,0,Optimization terminated successfully.,20,360.5078202180522

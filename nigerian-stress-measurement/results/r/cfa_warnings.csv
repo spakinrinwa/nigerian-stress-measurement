@@ -1,0 +1,10 @@
+"Model","Warning"
+"M1_one_factor",""
+"M2_two_factor",""
+"M3_bifactor","lavaan->lav_test_sb():  
+   could not invert information matrix needed for robust test statistic | lavaan->lav_object_post_check():  
+   some estimated ov variances are negative"
+"M4_wording",""
+"M5_one_factor_RI",""
+"M6_two_factor_RI","lavaan->lav_object_post_check():  
+   some estimated lv variances are negative"

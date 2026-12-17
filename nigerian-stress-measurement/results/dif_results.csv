@@ -1,0 +1,51 @@
+Item,Subscale,Grouping,N,N_focal,Focal,Converged,logit_group,p_uniform,p_nonuniform,p_combined,dR2_uniform,dR2_combined,q_combined,Effect,Flag
+PSS_1,Distress,Gender,314,108,Women,True,0.516874,0.030378,0.721924,0.090067,0.013104,0.013455,0.555233,negligible,False
+PSS_1,Distress,Home language,298,159,Yoruba,True,-0.037928,0.867456,0.06006,0.168336,8.2e-05,0.010473,0.555233,negligible,False
+PSS_1,Distress,Level,314,178,300 level and above,True,0.109583,0.624757,0.789337,0.85615,0.000674,0.000874,0.937179,negligible,False
+PSS_1,Distress,Age,313,164,21 years and over,True,-0.505166,0.023256,0.188917,0.03214,0.014421,0.019203,0.475832,negligible,False
+PSS_1,Distress,Accommodation,314,77,On-campus hostel,True,0.478288,0.062287,0.739017,0.166425,0.009734,0.010043,0.555233,negligible,False
+PSS_2,Distress,Gender,314,108,Women,True,-0.12034,0.611643,0.843973,0.862205,0.000702,0.000807,0.937179,negligible,False
+PSS_2,Distress,Home language,298,159,Yoruba,True,-0.596123,0.006286,0.637596,0.021405,0.021247,0.02187,0.475832,negligible,False
+PSS_2,Distress,Level,314,178,300 level and above,True,-0.268375,0.210254,0.71149,0.426035,0.004265,0.004636,0.665679,negligible,False
+PSS_2,Distress,Age,313,164,21 years and over,True,-0.207534,0.327833,0.137345,0.205472,0.002611,0.008602,0.600734,negligible,False
+PSS_2,Distress,Accommodation,314,77,On-campus hostel,True,0.206604,0.406164,0.259659,0.375203,0.001877,0.005324,0.612959,negligible,False
+PSS_3,Distress,Gender,314,108,Women,True,0.775038,0.000879,0.005208,8e-05,0.025948,0.043707,0.003988,moderate,True
+PSS_3,Distress,Home language,298,159,Yoruba,True,0.006713,0.975626,0.848176,0.981383,2e-06,9.4e-05,0.996857,negligible,False
+PSS_3,Distress,Level,314,178,300 level and above,True,0.36968,0.087114,0.221315,0.109551,0.006952,0.010479,0.555233,negligible,False
+PSS_3,Distress,Age,313,164,21 years and over,True,0.330871,0.123117,0.633777,0.271962,0.005666,0.006205,0.612959,negligible,False
+PSS_3,Distress,Accommodation,314,77,On-campus hostel,True,0.095431,0.704375,0.67682,0.853129,0.000343,0.000758,0.937179,negligible,False
+PSS_4,Control,Gender,314,108,Women,True,-0.274862,0.215799,0.163651,0.176202,0.004595,0.010381,0.555233,negligible,False
+PSS_4,Control,Home language,298,159,Yoruba,True,-0.06456,0.767331,0.570668,0.815012,0.000275,0.001282,0.937179,negligible,False
+PSS_4,Control,Level,314,178,300 level and above,True,-0.017169,0.936143,0.046105,0.136411,1.9e-05,0.011902,0.555233,negligible,False
+PSS_4,Control,Age,313,164,21 years and over,True,-0.223466,0.293891,0.019736,0.038067,0.003324,0.019553,0.475832,negligible,False
+PSS_4,Control,Accommodation,314,77,On-campus hostel,True,0.189293,0.441347,0.037489,0.085398,0.00178,0.014678,0.555233,negligible,False
+PSS_5,Control,Gender,314,108,Women,True,-0.216309,0.341231,0.168694,0.246558,0.002343,0.007222,0.612959,negligible,False
+PSS_5,Control,Home language,298,159,Yoruba,True,-0.186211,0.40003,0.233741,0.345386,0.001916,0.00574,0.612959,negligible,False
+PSS_5,Control,Level,314,178,300 level and above,True,-0.230217,0.292619,0.671574,0.525371,0.002864,0.003328,0.709961,negligible,False
+PSS_5,Control,Age,313,164,21 years and over,True,-0.121704,0.574038,0.488528,0.67175,0.000821,0.002067,0.861217,negligible,False
+PSS_5,Control,Accommodation,314,77,On-campus hostel,True,0.19278,0.439295,0.314892,0.447497,0.001548,0.004155,0.678026,negligible,False
+PSS_6,Distress,Gender,314,108,Women,True,-0.297584,0.209676,0.35983,0.29937,0.004337,0.006639,0.612959,negligible,False
+PSS_6,Distress,Home language,298,159,Yoruba,True,-0.297687,0.179012,0.198987,0.177675,0.005281,0.010077,0.555233,negligible,False
+PSS_6,Distress,Level,314,178,300 level and above,True,-0.340791,0.117663,0.906775,0.29202,0.006738,0.006775,0.612959,negligible,False
+PSS_6,Distress,Age,313,164,21 years and over,True,-0.030711,0.886662,0.873712,0.977469,5.6e-05,0.000126,0.996857,negligible,False
+PSS_6,Distress,Accommodation,314,77,On-campus hostel,True,0.088037,0.721638,0.120622,0.281372,0.000351,0.006979,0.612959,negligible,False
+PSS_7,Control,Gender,314,108,Women,True,0.386148,0.083569,0.40493,0.158205,0.008764,0.010783,0.555233,negligible,False
+PSS_7,Control,Home language,298,159,Yoruba,True,0.185605,0.388381,0.139099,0.230859,0.002299,0.009025,0.607523,negligible,False
+PSS_7,Control,Level,314,178,300 level and above,True,0.369393,0.080549,0.925576,0.216264,0.008938,0.008964,0.600734,negligible,False
+PSS_7,Control,Age,313,164,21 years and over,True,-0.048973,0.815275,0.155431,0.354746,0.000161,0.006103,0.612959,negligible,False
+PSS_7,Control,Accommodation,314,77,On-campus hostel,True,0.017085,0.944171,0.970243,0.996857,1.4e-05,1.9e-05,0.996857,negligible,False
+PSS_8,Control,Gender,314,108,Women,True,0.033922,0.879091,0.248248,0.507561,6.5e-05,0.003798,0.704946,negligible,False
+PSS_8,Control,Home language,298,159,Yoruba,True,0.157569,0.469431,0.688136,0.710197,0.001553,0.00203,0.866094,negligible,False
+PSS_8,Control,Level,314,178,300 level and above,True,0.086977,0.685546,0.448058,0.690904,0.00046,0.002073,0.86363,negligible,False
+PSS_8,Control,Age,313,164,21 years and over,True,0.020092,0.924956,0.994436,0.99555,2.5e-05,2.5e-05,0.996857,negligible,False
+PSS_8,Control,Accommodation,314,77,On-campus hostel,True,-0.007866,0.974264,0.051452,0.149977,3e-06,0.010586,0.555233,negligible,False
+PSS_9,Distress,Gender,314,108,Women,True,0.270595,0.236038,0.458969,0.37672,0.003843,0.005339,0.612959,negligible,False
+PSS_9,Distress,Home language,298,159,Yoruba,True,0.249548,0.251527,0.380158,0.352574,0.00384,0.006082,0.612959,negligible,False
+PSS_9,Distress,Level,314,178,300 level and above,True,0.206212,0.334425,0.237534,0.312413,0.002552,0.006359,0.612959,negligible,False
+PSS_9,Distress,Age,313,164,21 years and over,True,0.139634,0.509353,0.701346,0.747339,0.001196,0.0016,0.88969,negligible,False
+PSS_9,Distress,Accommodation,314,77,On-campus hostel,True,-0.246373,0.326766,0.766283,0.591548,0.002634,0.002875,0.778353,negligible,False
+PSS_10,Distress,Gender,314,108,Women,True,0.420103,0.06951,0.254249,0.100542,0.008046,0.011197,0.555233,negligible,False
+PSS_10,Distress,Home language,298,159,Yoruba,True,0.47265,0.034583,0.706601,0.099892,0.011373,0.011731,0.555233,negligible,False
+PSS_10,Distress,Level,314,178,300 level and above,True,0.259366,0.236395,0.906117,0.492659,0.003434,0.003468,0.704946,negligible,False
+PSS_10,Distress,Age,313,164,21 years and over,True,0.282277,0.193554,0.620885,0.380035,0.004149,0.004747,0.612959,negligible,False
+PSS_10,Distress,Accommodation,314,77,On-campus hostel,True,-0.155819,0.535081,0.312972,0.495884,0.000944,0.003436,0.704946,negligible,False

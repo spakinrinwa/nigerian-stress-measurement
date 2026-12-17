@@ -1,0 +1,51 @@
+Item,Grouping,p,dR2,q,Flag
+PSS_1,Gender,0.132,0.0129,0.5016,False
+PSS_1,Home language,0.4959,0.0047,0.7822,False
+PSS_1,Level,0.7972,0.0015,0.9059,False
+PSS_1,Age,0.0439,0.0199,0.5016,False
+PSS_1,Accommodation,0.2664,0.0085,0.5792,False
+PSS_2,Gender,0.9778,0.0001,0.98,False
+PSS_2,Home language,0.0208,0.0261,0.5016,False
+PSS_2,Level,0.3395,0.0069,0.679,False
+PSS_2,Age,0.4567,0.0051,0.7611,False
+PSS_2,Accommodation,0.1239,0.0134,0.5016,False
+PSS_3,Gender,0.0018,0.0342,0.0892,False
+PSS_3,Home language,0.889,0.0007,0.926,False
+PSS_3,Level,0.204,0.0088,0.5197,False
+PSS_3,Age,0.5436,0.0034,0.7822,False
+PSS_3,Accommodation,0.6981,0.002,0.8118,False
+PSS_4,Gender,0.1215,0.0147,0.5016,False
+PSS_4,Home language,0.5911,0.0039,0.7852,False
+PSS_4,Level,0.2824,0.0089,0.5883,False
+PSS_4,Age,0.0329,0.0239,0.5016,False
+PSS_4,Accommodation,0.1449,0.0135,0.5016,False
+PSS_5,Gender,0.5206,0.0039,0.7822,False
+PSS_5,Home language,0.2438,0.0087,0.5792,False
+PSS_5,Level,0.5968,0.0031,0.7852,False
+PSS_5,Age,0.8754,0.0008,0.926,False
+PSS_5,Accommodation,0.3793,0.0057,0.7024,False
+PSS_6,Gender,0.6622,0.0027,0.7952,False
+PSS_6,Home language,0.1913,0.0117,0.5197,False
+PSS_6,Level,0.2079,0.0104,0.5197,False
+PSS_6,Age,0.6658,0.0027,0.7952,False
+PSS_6,Accommodation,0.5476,0.004,0.7822,False
+PSS_7,Gender,0.0715,0.0172,0.5016,False
+PSS_7,Home language,0.1505,0.0131,0.5016,False
+PSS_7,Level,0.1258,0.0136,0.5016,False
+PSS_7,Age,0.6246,0.0031,0.7952,False
+PSS_7,Accommodation,0.8795,0.0008,0.926,False
+PSS_8,Gender,0.4104,0.0058,0.7151,False
+PSS_8,Home language,0.98,0.0001,0.98,False
+PSS_8,Level,0.668,0.0027,0.7952,False
+PSS_8,Age,0.8222,0.0013,0.9135,False
+PSS_8,Accommodation,0.1178,0.014,0.5016,False
+PSS_9,Gender,0.1493,0.0123,0.5016,False
+PSS_9,Home language,0.1926,0.0115,0.5197,False
+PSS_9,Level,0.3687,0.0065,0.7024,False
+PSS_9,Age,0.2596,0.0088,0.5792,False
+PSS_9,Accommodation,0.1736,0.0114,0.5197,False
+PSS_10,Gender,0.1089,0.0123,0.5016,False
+PSS_10,Home language,0.0595,0.0164,0.5016,False
+PSS_10,Level,0.5861,0.003,0.7852,False
+PSS_10,Age,0.5213,0.0036,0.7822,False
+PSS_10,Accommodation,0.4148,0.0049,0.7151,False

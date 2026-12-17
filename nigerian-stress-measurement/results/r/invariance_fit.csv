@@ -1,0 +1,9 @@
+"Grouping","n","Model","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","rmsea.ci.lower.scaled","rmsea.ci.upper.scaled","srmr","cfi.robust","tli.robust","rmsea.robust","converged"
+"Gender",314,"configural",136.3069,68,0,0.9036,0.8725,0.0802,0.0605,0.0997,0.0798,0.8187,0.76,0.0959,TRUE
+"Gender",314,"thresholds",152.7102,84,0,0.9031,0.8962,0.0724,0.0538,0.0905,0.0798,NA,NA,NA,TRUE
+"Gender",314,"metric",159.9936,92,0,0.9041,0.9062,0.0688,0.0506,0.0864,0.0823,NA,NA,NA,TRUE
+"Gender",314,"scalar",170.0231,100,0,0.9012,0.9111,0.067,0.0493,0.084,0.0827,NA,NA,NA,TRUE
+"Home language",298,"configural",174.2489,68,0,0.8637,0.8197,0.1027,0.084,0.1217,0.0918,0.8002,0.7355,0.1103,TRUE
+"Home language",298,"thresholds",193.0711,86,0,0.8627,0.8563,0.0917,0.0745,0.109,0.0918,NA,NA,NA,TRUE
+"Home language",298,"metric",201.3477,94,0,0.8623,0.8682,0.0878,0.0711,0.1046,0.0941,NA,NA,NA,TRUE
+"Home language",298,"scalar",216.1307,102,0,0.8536,0.8709,0.087,0.0708,0.1031,0.0942,NA,NA,NA,TRUE
